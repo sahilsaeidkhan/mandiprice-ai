@@ -1,0 +1,1136 @@
+{
+  "Onion@Lucknow": {
+    "commodity": "Onion",
+    "market": "Lucknow",
+    "as_of": "2026-04-17",
+    "last_price": 1000.0,
+    "days": [
+      {
+        "date": "2026-04-18",
+        "horizon_days": 1,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      },
+      {
+        "date": "2026-04-19",
+        "horizon_days": 2,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 3,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 4,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 5,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 6,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 7,
+        "pred_price": 1000.0,
+        "low_80": 942.0,
+        "high_80": 1030.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 942\u20131,030.",
+    "band_coverage_pct": 86.8,
+    "band_half_width_pct": 8.1,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-8.1% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Onion@Agra": {
+    "commodity": "Onion",
+    "market": "Agra",
+    "as_of": "2026-04-18",
+    "last_price": 800.0,
+    "days": [
+      {
+        "date": "2026-04-19",
+        "horizon_days": 1,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 2,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 3,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 4,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 5,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 6,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 7,
+        "pred_price": 800.0,
+        "low_80": 757.0,
+        "high_80": 853.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 757\u2013853.",
+    "band_coverage_pct": 83.0,
+    "band_half_width_pct": 7.4,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-7.4% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Onion@Azamgarh": {
+    "commodity": "Onion",
+    "market": "Azamgarh",
+    "as_of": "2026-01-21",
+    "last_price": 1350.0,
+    "days": [
+      {
+        "date": "2026-01-22",
+        "horizon_days": 1,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      },
+      {
+        "date": "2026-01-23",
+        "horizon_days": 2,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      },
+      {
+        "date": "2026-01-24",
+        "horizon_days": 3,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      },
+      {
+        "date": "2026-01-25",
+        "horizon_days": 4,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      },
+      {
+        "date": "2026-01-26",
+        "horizon_days": 5,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      },
+      {
+        "date": "2026-01-27",
+        "horizon_days": 6,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      },
+      {
+        "date": "2026-01-28",
+        "horizon_days": 7,
+        "pred_price": 1350.0,
+        "low_80": 1241.0,
+        "high_80": 1454.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 1,241\u20131,454.",
+    "band_coverage_pct": 64.2,
+    "band_half_width_pct": 10.7,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-10.7% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Onion@Gorakhpur": {
+    "commodity": "Onion",
+    "market": "Gorakhpur",
+    "as_of": "2026-04-20",
+    "last_price": 1000.0,
+    "days": [
+      {
+        "date": "2026-04-21",
+        "horizon_days": 1,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 2,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 3,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 4,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 5,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      },
+      {
+        "date": "2026-04-26",
+        "horizon_days": 6,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      },
+      {
+        "date": "2026-04-27",
+        "horizon_days": 7,
+        "pred_price": 1000.0,
+        "low_80": 952.0,
+        "high_80": 1050.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 952\u20131,050.",
+    "band_coverage_pct": 86.8,
+    "band_half_width_pct": 6.4,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-6.4% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Onion@Lasalgaon": {
+    "commodity": "Onion",
+    "market": "Lasalgaon",
+    "as_of": "2026-04-17",
+    "last_price": 1000.0,
+    "days": [
+      {
+        "date": "2026-04-18",
+        "horizon_days": 1,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      },
+      {
+        "date": "2026-04-19",
+        "horizon_days": 2,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 3,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 4,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 5,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 6,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 7,
+        "pred_price": 1000.0,
+        "low_80": 899.0,
+        "high_80": 1128.0
+      }
+    ],
+    "call": "STEADY \u2014 today's price sits mid-range (53th percentile of the last 30 days). Sell whenever it suits you; in 7 days it will most likely be Rs 899\u20131,128.",
+    "band_coverage_pct": 83.0,
+    "band_half_width_pct": 12.3,
+    "range_pctile_30d": 53.0,
+    "band_note": "In the last year this mandi's price typically moved +/-12.3% in a week.",
+    "range_note": "Today's price is at the 53th percentile of its last-30-day range."
+  },
+  "Onion@Pune": {
+    "commodity": "Onion",
+    "market": "Pune",
+    "as_of": "2026-04-20",
+    "last_price": 750.0,
+    "days": [
+      {
+        "date": "2026-04-21",
+        "horizon_days": 1,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 2,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 3,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 4,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 5,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      },
+      {
+        "date": "2026-04-26",
+        "horizon_days": 6,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      },
+      {
+        "date": "2026-04-27",
+        "horizon_days": 7,
+        "pred_price": 750.0,
+        "low_80": 667.0,
+        "high_80": 849.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 667\u2013849.",
+    "band_coverage_pct": 92.5,
+    "band_half_width_pct": 13.6,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-13.6% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Potato@Lucknow": {
+    "commodity": "Potato",
+    "market": "Lucknow",
+    "as_of": "2026-04-14",
+    "last_price": 1100.0,
+    "days": [
+      {
+        "date": "2026-04-15",
+        "horizon_days": 1,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      },
+      {
+        "date": "2026-04-16",
+        "horizon_days": 2,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      },
+      {
+        "date": "2026-04-17",
+        "horizon_days": 3,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      },
+      {
+        "date": "2026-04-18",
+        "horizon_days": 4,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      },
+      {
+        "date": "2026-04-19",
+        "horizon_days": 5,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 6,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 7,
+        "pred_price": 1100.0,
+        "low_80": 1056.0,
+        "high_80": 1133.0
+      }
+    ],
+    "call": "SELL NOW \u2014 today's price is near the top of its last-30-day range (100th percentile). Locking in today's price looks sensible; in 7 days it will most likely be Rs 1,056\u20131,133.",
+    "band_coverage_pct": 73.6,
+    "band_half_width_pct": 3.3,
+    "range_pctile_30d": 100.0,
+    "band_note": "In the last year this mandi's price typically moved +/-3.3% in a week.",
+    "range_note": "Today's price is at the 100th percentile of its last-30-day range."
+  },
+  "Potato@Agra": {
+    "commodity": "Potato",
+    "market": "Agra",
+    "as_of": "2026-04-19",
+    "last_price": 500.0,
+    "days": [
+      {
+        "date": "2026-04-20",
+        "horizon_days": 1,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 2,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 3,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 4,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 5,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 6,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      },
+      {
+        "date": "2026-04-26",
+        "horizon_days": 7,
+        "pred_price": 500.0,
+        "low_80": 461.0,
+        "high_80": 519.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 461\u2013519.",
+    "band_coverage_pct": 86.8,
+    "band_half_width_pct": 6.7,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-6.7% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Potato@Azamgarh": {
+    "commodity": "Potato",
+    "market": "Azamgarh",
+    "as_of": "2026-01-13",
+    "last_price": 735.0,
+    "days": [
+      {
+        "date": "2026-01-14",
+        "horizon_days": 1,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      },
+      {
+        "date": "2026-01-15",
+        "horizon_days": 2,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      },
+      {
+        "date": "2026-01-16",
+        "horizon_days": 3,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      },
+      {
+        "date": "2026-01-17",
+        "horizon_days": 4,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      },
+      {
+        "date": "2026-01-18",
+        "horizon_days": 5,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      },
+      {
+        "date": "2026-01-19",
+        "horizon_days": 6,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      },
+      {
+        "date": "2026-01-20",
+        "horizon_days": 7,
+        "pred_price": 735.0,
+        "low_80": 682.0,
+        "high_80": 766.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (4th percentile). Waiting costs little; in 7 days it will most likely be Rs 682\u2013766.",
+    "band_coverage_pct": 77.4,
+    "band_half_width_pct": 8.0,
+    "range_pctile_30d": 4.0,
+    "band_note": "In the last year this mandi's price typically moved +/-8.0% in a week.",
+    "range_note": "Today's price is at the 4th percentile of its last-30-day range."
+  },
+  "Potato@Gorakhpur": {
+    "commodity": "Potato",
+    "market": "Gorakhpur",
+    "as_of": "2026-02-27",
+    "last_price": 807.0,
+    "days": [
+      {
+        "date": "2026-02-28",
+        "horizon_days": 1,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      },
+      {
+        "date": "2026-03-01",
+        "horizon_days": 2,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      },
+      {
+        "date": "2026-03-02",
+        "horizon_days": 3,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      },
+      {
+        "date": "2026-03-03",
+        "horizon_days": 4,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      },
+      {
+        "date": "2026-03-04",
+        "horizon_days": 5,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      },
+      {
+        "date": "2026-03-05",
+        "horizon_days": 6,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      },
+      {
+        "date": "2026-03-06",
+        "horizon_days": 7,
+        "pred_price": 807.0,
+        "low_80": 753.0,
+        "high_80": 845.0
+      }
+    ],
+    "call": "SELL NOW \u2014 today's price is near the top of its last-30-day range (100th percentile). Locking in today's price looks sensible; in 7 days it will most likely be Rs 753\u2013845.",
+    "band_coverage_pct": 75.5,
+    "band_half_width_pct": 7.6,
+    "range_pctile_30d": 100.0,
+    "band_note": "In the last year this mandi's price typically moved +/-7.6% in a week.",
+    "range_note": "Today's price is at the 100th percentile of its last-30-day range."
+  },
+  "Potato@Pune": {
+    "commodity": "Potato",
+    "market": "Pune",
+    "as_of": "2026-04-20",
+    "last_price": 800.0,
+    "days": [
+      {
+        "date": "2026-04-21",
+        "horizon_days": 1,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 2,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 3,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 4,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 5,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      },
+      {
+        "date": "2026-04-26",
+        "horizon_days": 6,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      },
+      {
+        "date": "2026-04-27",
+        "horizon_days": 7,
+        "pred_price": 800.0,
+        "low_80": 711.0,
+        "high_80": 880.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 711\u2013880.",
+    "band_coverage_pct": 96.2,
+    "band_half_width_pct": 11.0,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-11.0% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Potato@Varanasi": {
+    "commodity": "Potato",
+    "market": "Varanasi",
+    "as_of": "2026-04-19",
+    "last_price": 800.0,
+    "days": [
+      {
+        "date": "2026-04-20",
+        "horizon_days": 1,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 2,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 3,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 4,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 5,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 6,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-26",
+        "horizon_days": 7,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 776\u2013824.",
+    "band_coverage_pct": 69.8,
+    "band_half_width_pct": 3.0,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-3.0% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Tomato@Lucknow": {
+    "commodity": "Tomato",
+    "market": "Lucknow",
+    "as_of": "2026-04-17",
+    "last_price": 700.0,
+    "days": [
+      {
+        "date": "2026-04-18",
+        "horizon_days": 1,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      },
+      {
+        "date": "2026-04-19",
+        "horizon_days": 2,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 3,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 4,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 5,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 6,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 7,
+        "pred_price": 700.0,
+        "low_80": 654.0,
+        "high_80": 832.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 654\u2013832.",
+    "band_coverage_pct": 86.8,
+    "band_half_width_pct": 19.1,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-19.1% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Tomato@Agra": {
+    "commodity": "Tomato",
+    "market": "Agra",
+    "as_of": "2026-04-07",
+    "last_price": 1170.0,
+    "days": [
+      {
+        "date": "2026-04-08",
+        "horizon_days": 1,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      },
+      {
+        "date": "2026-04-09",
+        "horizon_days": 2,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      },
+      {
+        "date": "2026-04-10",
+        "horizon_days": 3,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      },
+      {
+        "date": "2026-04-11",
+        "horizon_days": 4,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      },
+      {
+        "date": "2026-04-12",
+        "horizon_days": 5,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      },
+      {
+        "date": "2026-04-13",
+        "horizon_days": 6,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      },
+      {
+        "date": "2026-04-14",
+        "horizon_days": 7,
+        "pred_price": 1170.0,
+        "low_80": 1027.0,
+        "high_80": 1496.0
+      }
+    ],
+    "call": "WAIT \u2014 today's price is near the bottom of its last-30-day range (0th percentile). Waiting costs little; in 7 days it will most likely be Rs 1,027\u20131,496.",
+    "band_coverage_pct": 94.3,
+    "band_half_width_pct": 27.8,
+    "range_pctile_30d": 0.0,
+    "band_note": "In the last year this mandi's price typically moved +/-27.8% in a week.",
+    "range_note": "Today's price is at the 0th percentile of its last-30-day range."
+  },
+  "Tomato@Azamgarh": {
+    "commodity": "Tomato",
+    "market": "Azamgarh",
+    "as_of": "2026-01-07",
+    "last_price": 2750.0,
+    "days": [
+      {
+        "date": "2026-01-08",
+        "horizon_days": 1,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      },
+      {
+        "date": "2026-01-09",
+        "horizon_days": 2,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      },
+      {
+        "date": "2026-01-10",
+        "horizon_days": 3,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      },
+      {
+        "date": "2026-01-11",
+        "horizon_days": 4,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      },
+      {
+        "date": "2026-01-12",
+        "horizon_days": 5,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      },
+      {
+        "date": "2026-01-13",
+        "horizon_days": 6,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      },
+      {
+        "date": "2026-01-14",
+        "horizon_days": 7,
+        "pred_price": 2750.0,
+        "low_80": 2440.0,
+        "high_80": 3268.0
+      }
+    ],
+    "call": "STEADY \u2014 today's price sits mid-range (39th percentile of the last 30 days). Sell whenever it suits you; in 7 days it will most likely be Rs 2,440\u20133,268.",
+    "band_coverage_pct": 86.8,
+    "band_half_width_pct": 19.2,
+    "range_pctile_30d": 39.0,
+    "band_note": "In the last year this mandi's price typically moved +/-19.2% in a week.",
+    "range_note": "Today's price is at the 39th percentile of its last-30-day range."
+  },
+  "Tomato@Gorakhpur": {
+    "commodity": "Tomato",
+    "market": "Gorakhpur",
+    "as_of": "2026-04-14",
+    "last_price": 1500.0,
+    "days": [
+      {
+        "date": "2026-04-15",
+        "horizon_days": 1,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      },
+      {
+        "date": "2026-04-16",
+        "horizon_days": 2,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      },
+      {
+        "date": "2026-04-17",
+        "horizon_days": 3,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      },
+      {
+        "date": "2026-04-18",
+        "horizon_days": 4,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      },
+      {
+        "date": "2026-04-19",
+        "horizon_days": 5,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 6,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 7,
+        "pred_price": 1500.0,
+        "low_80": 1315.0,
+        "high_80": 1735.0
+      }
+    ],
+    "call": "SELL NOW \u2014 today's price is near the top of its last-30-day range (98th percentile). Locking in today's price looks sensible; in 7 days it will most likely be Rs 1,315\u20131,735.",
+    "band_coverage_pct": 84.9,
+    "band_half_width_pct": 19.5,
+    "range_pctile_30d": 98.0,
+    "band_note": "In the last year this mandi's price typically moved +/-19.5% in a week.",
+    "range_note": "Today's price is at the 98th percentile of its last-30-day range."
+  },
+  "Tomato@Pune": {
+    "commodity": "Tomato",
+    "market": "Pune",
+    "as_of": "2026-04-20",
+    "last_price": 1400.0,
+    "days": [
+      {
+        "date": "2026-04-21",
+        "horizon_days": 1,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 2,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 3,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 4,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 5,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      },
+      {
+        "date": "2026-04-26",
+        "horizon_days": 6,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      },
+      {
+        "date": "2026-04-27",
+        "horizon_days": 7,
+        "pred_price": 1400.0,
+        "low_80": 1050.0,
+        "high_80": 2044.0
+      }
+    ],
+    "call": "SELL NOW \u2014 today's price is near the top of its last-30-day range (100th percentile). Locking in today's price looks sensible; in 7 days it will most likely be Rs 1,050\u20132,044.",
+    "band_coverage_pct": 100.0,
+    "band_half_width_pct": 46.0,
+    "range_pctile_30d": 100.0,
+    "band_note": "In the last year this mandi's price typically moved +/-46.0% in a week.",
+    "range_note": "Today's price is at the 100th percentile of its last-30-day range."
+  },
+  "Tomato@Varanasi": {
+    "commodity": "Tomato",
+    "market": "Varanasi",
+    "as_of": "2026-04-18",
+    "last_price": 800.0,
+    "days": [
+      {
+        "date": "2026-04-19",
+        "horizon_days": 1,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-20",
+        "horizon_days": 2,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-21",
+        "horizon_days": 3,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-22",
+        "horizon_days": 4,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-23",
+        "horizon_days": 5,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-24",
+        "horizon_days": 6,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      },
+      {
+        "date": "2026-04-25",
+        "horizon_days": 7,
+        "pred_price": 800.0,
+        "low_80": 776.0,
+        "high_80": 824.0
+      }
+    ],
+    "call": "SELL NOW \u2014 today's price is near the top of its last-30-day range (100th percentile). Locking in today's price looks sensible; in 7 days it will most likely be Rs 776\u2013824.",
+    "band_coverage_pct": 98.1,
+    "band_half_width_pct": 3.0,
+    "range_pctile_30d": 100.0,
+    "band_note": "In the last year this mandi's price typically moved +/-3.0% in a week.",
+    "range_note": "Today's price is at the 100th percentile of its last-30-day range."
+  }
+}
